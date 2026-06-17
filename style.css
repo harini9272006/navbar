@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(68, 134, 134);
+    color: aliceblue;
+    align-items: center;
+    padding: 14px 35px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    text-decoration: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link a{
+    text-decoration: none;
+    color: azure;
+    font-size: 16px;
+}
+
+.butn {
+    padding: 8px 16px;
+    border: none;
+    background-color: rgb(163, 214, 241);
+    color: white;
+}
